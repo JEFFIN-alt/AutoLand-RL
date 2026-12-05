@@ -1,0 +1,11 @@
+{
+    "episodes": 100,
+    "landings": 52,
+    "target_landings_approx": 14,
+    "failures": 37,
+    "timeouts": 11,
+    "mean_reward": 58.13470550132027,
+    "reward_std": 127.81482477206157,
+    "best_reward": 228.75792539083918,
+    "worst_reward": -200.57992374218202
+}

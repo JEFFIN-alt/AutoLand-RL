@@ -1,0 +1,26 @@
+{
+    "-5.0": {
+        "episodes": 100,
+        "landings": 77,
+        "precision_landings": 41,
+        "timeouts": 21,
+        "failures": 2,
+        "mean_reward": 231.9543244429895
+    },
+    "-10.0": {
+        "episodes": 100,
+        "landings": 96,
+        "precision_landings": 90,
+        "timeouts": 2,
+        "failures": 2,
+        "mean_reward": 248.18493065845792
+    },
+    "-11.5": {
+        "episodes": 100,
+        "landings": 94,
+        "precision_landings": 92,
+        "timeouts": 2,
+        "failures": 4,
+        "mean_reward": 233.35802327035447
+    }
+}
